@@ -1,0 +1,99 @@
+﻿doc_id,severity,issue_type,evidence,action
+page_001,review,wiki_markup,1 處，例如：0816944°E﻿ /25.0363056; 121.0816944維基百科，自由的百科全書25°2′10.70″N121°4′54.10″E﻿ / ﻿25.0363056°N 121.0816944°E﻿ /25.036,人工比較後再修改正文
+page_002,review,classification_review,觀音區旅遊總覽；原網站名稱標題過於籠統,需人工核對，候選不等於核准
+page_005,review,javascript,14 處，例如：ads001(adsbygoogle = window.adsbygoogle  []).push({});日治時代就已經是熱門景點的「白沙岬燈塔」，位於「觀音海岸」,人工比較後再修改正文
+page_006,review,site_navigation,"1 處，例如：:::目前位置：首頁園區簡介START middle column11.html, 園區簡介## 園區簡介
+radio按鈕區設立緣起與開",人工比較後再修改正文
+page_006,review,classification_review,來源為觀音產業園區服務中心，產業為主要內容,需人工核對，候選不等於核准
+page_007,review,javascript,"16 處，例如：跳到主要內容區塊跳到主要內容區塊var $a = $('.foraccessibility a'); $a.on('click', function (evt) { var ",人工比較後再修改正文
+page_007,review,site_navigation,"7 處，例如：跳到主要內容區塊跳到主要內容區塊var $a = $('.foraccessibility a'); $a.on('click', functio",人工比較後再修改正文
+page_008,review,unclassified,目前未分類,確認是否為目錄、無效來源或待分類內容
+page_008,review,classification_review,甘泉寺官方資訊，但正文過短；須複核,需人工核對，候選不等於核准
+page_009,review,classification_review,原文提及龍潭／楊梅交界；與觀音區甘泉寺可能混淆，先核實地點，勿直接採用,需人工核對，候選不等於核准
+page_010,review,wiki_markup,1 處，例如：21.081593°E﻿ /25.037070; 121.081593维基百科，自由的百科全书25°02′13″N121°04′54″E﻿ / ﻿25.037070°N 121.081593°E﻿ /25.037070; 1,人工比較後再修改正文
+page_013,review,site_navigation,"2 處，例如：:::- 首頁
+農遊好所在
+休閒農業區
+蓮花園休閒農業區
+4.1更新日期:2026-02-26人氣115918加入收藏蓮花園休閒農業區洛",人工比較後再修改正文
+page_015,review,wiki_markup,"1 處，例如：维基百科，自由的百科全书 觀音坑溪
+過觀音坑溪橋入淡水河，對岸右邊是社子，左邊是關渡
+流域
+水系  淡水河
+源頭
+• 位置  觀音山 南側（凌雲禪寺附近）",人工比較後再修改正文
+page_015,review,classification_review,觀音坑溪位於新北五股及淡水河流域，不是桃園觀音區；先檢查收錄目的,需人工核對，候選不等於核准
+page_016,review,wiki_markup,"1 處，例如：维基百科，自由的百科全书 大堀溪
+流域
+流向  臺灣海峽
+源頭
+• 位置  東高山頂
+河口  崁頭仔
+流域面積  47.38平方公里（18平方英里）
+位置",人工比較後再修改正文
+page_017,review,site_navigation,"5 處，例如：跳過此子選單列請按[Enter]，繼續則按[Tab]- 友善列印)
+字級縮小
+字級放大
+:::## 來來牛家莊
+4(2092)上一張下一張店家電",人工比較後再修改正文
+page_020,review,wiki_markup,"3 處，例如：N 121.04722°E﻿ /25.02611; 121.04722坐标：参数： ""type="" 应为 ""type:""
+维基百科，自由的百科全书 大潭發電廠
+大潭發電廠
+國家／地区  中華民國 （ 臺灣 ）
+位",人工比較後再修改正文
+page_025,review,javascript,"3 處，例如：in:0 auto;width:728px;""<ins class=""adsbygoogle"" style=""display:inline-block;width:728px;height:15px"" data-ad-cl",人工比較後再修改正文
+page_028,review,missing_title,缺少標題,核對原始網站後人工填寫；勿虛構
+page_028,review,classification_review,石門水庫移民聚落─觀音草漯移民新村，需確認正式標題,需人工核對，候選不等於核准
+page_031,review,site_navigation,"1 處，例如：:::首頁/文獻電子期刊/期刊內容# Yukeh Batu, betunux balay!──石門水庫顛沛世紀中的泰雅奇女子老照片講古第",人工比較後再修改正文
+extra_001,review,javascript,"6 處，例如：選單列請按[Enter]，繼續則按[Tab]網頁功能- 列印內容;)
+$(function () { $('[tab-cp]').each(function () { $(this).click(function (ev",人工比較後再修改正文
+extra_001,review,site_navigation,"3 處，例如：:::認識本區- 行政區域
+觀音意象
+:::## 觀音意象
+跳過此子選單列請按[Enter]，繼續則按[Tab]網頁功能- 列印內容;)",人工比較後再修改正文
+extra_002,review,javascript,"6 處，例如：選單列請按[Enter]，繼續則按[Tab]網頁功能- 列印內容;)
+$(function () { $('[tab-cp]').each(function () { $(this).click(function (ev",人工比較後再修改正文
+extra_002,review,site_navigation,"3 處，例如：:::觀音區介紹- 認識本區
+觀光旅遊資訊
+本所組織介紹
+本所沿革
+未來展望
+:::## 本所沿革
+跳過此子選單列請按[Enter]，繼",人工比較後再修改正文
+extra_003,review,javascript,"10 處，例如：跳到主要內容區塊跳到主要內容區塊var $a = $('.foraccessibility a'); $a.on('click', function (evt) { var ",人工比較後再修改正文
+extra_003,review,site_navigation,"7 處，例如：跳到主要內容區塊跳到主要內容區塊var $a = $('.foraccessibility a'); $a.on('click', functio",人工比較後再修改正文
+extra_003,review,unclassified,目前未分類,確認是否為目錄、無效來源或待分類內容
+extra_003,review,classification_review,網站導覽頁非單一地方專題，建議維持未分類,需人工核對，候選不等於核准
+extra_004,review,missing_content,正文／字幕為空,記錄狀態並保留空值
+extra_004,review,unclassified,目前未分類,確認是否為目錄、無效來源或待分類內容
+extra_004,review,classification_review,原抓取不可用，保留未分類,需人工核對，候選不等於核准
+extra_005,review,unclassified,目前未分類,確認是否為目錄、無效來源或待分類內容
+extra_005,review,classification_review,全桃園景點目錄，不等於觀音專屬內容,需人工核對，候選不等於核准
+extra_009,review,javascript,"6 處，例如：選單列請按[Enter]，繼續則按[Tab]網頁功能- 列印內容;)
+$(function () { $('[tab-cp]').each(function () { $(this).click(function (ev",人工比較後再修改正文
+extra_009,review,site_navigation,"2 處，例如：:::## 觀新藻礁
+跳過此子選單列請按[Enter]，繼續則按[Tab]網頁功能- 列印內容;)
+$(function () { $(",人工比較後再修改正文
+extra_012,review,site_navigation,"1 處，例如：:::首頁環境教育設施場所查詢 檢視## 檢視
+設施場所名稱：草漯沙丘
+設施場所地址或座落  桃園市觀音區中興路469號
+場域特色簡介 ",人工比較後再修改正文
+extra_014,review,site_navigation,"1 處，例如：:::Banner 區塊展覽區域 (動態 Tabs / Panels)### 交通資訊
+自行開車
+❶ 竹圍漁港展區 🚗開始導航前往竹圍漁",人工比較後再修改正文
+extra_015,review,site_navigation,"2 處，例如：:::- 首頁
+農遊熱搜
+農遊行事曆
+2026桃園蓮花季【百蓮好荷】
+桃園市2026-07-04~2026-08-30發佈日期:2026",人工比較後再修改正文
+extra_041,review,missing_content,正文／字幕為空,記錄狀態並保留空值
+extra_041,review,unclassified,目前未分類,確認是否為目錄、無效來源或待分類內容
+extra_041,review,classification_review,觀新藻礁相關影片；先確認字幕與原始影片內容,需人工核對，候選不等於核准
+extra_043,review,unclassified,目前未分類,確認是否為目錄、無效來源或待分類內容
+extra_043,review,classification_review,蓮花季影片；與 extra_044 比對主題一致性,需人工核對，候選不等於核准
+extra_044,review,unclassified,目前未分類,確認是否為目錄、無效來源或待分類內容
+extra_044,review,classification_review,蓮花季影片；與 extra_043 比對主題一致性,需人工核對，候選不等於核准
+extra_041,review,no_subtitles,沒有多軌字幕,保留未取得狀態
+extra_043,review,no_subtitles,沒有多軌字幕,保留未取得狀態
+extra_044,review,no_subtitles,沒有多軌字幕,保留未取得狀態
+page_030,review,asr_typo,找到「師妹水庫」等疑似語音誤辨,須聽原音核對「石門水庫」

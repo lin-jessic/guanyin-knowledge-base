@@ -1,0 +1,25 @@
+{
+  "source": "output/index.jsonl 與 output/video_multimodal/*.json（GitHub 本機版本）",
+  "counts": {
+    "images_in_index": 634,
+    "doc_web": 67,
+    "frames_in_index": 40,
+    "doc_video": 10,
+    "subtitle_segments_input": 3849,
+    "documents": 77,
+    "review_rows": 77,
+    "video_json": 10
+  },
+  "issue_counts": {
+    "wiki_markup": 5,
+    "classification_review": 12,
+    "javascript": 7,
+    "site_navigation": 12,
+    "unclassified": 7,
+    "missing_title": 1,
+    "missing_content": 2,
+    "no_subtitles": 3,
+    "asr_typo": 1
+  },
+  "readme": "審核候選不得視為人工已確認"
+}
