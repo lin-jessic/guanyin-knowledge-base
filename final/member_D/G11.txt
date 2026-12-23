@@ -1,0 +1,14 @@
+AI Tutor（ClassTutor）測試問題與結果
+YouTube 影片連結：https://youtu.be/vdCGq6J3lGg
+
+【測試問題 1】
+問題：本組的 NATURAL JOIN 以哪個欄位結合？兩法核對筆數是多少？
+AI 助教回答：
+本組在 documents 與 images 之間的 NATURAL JOIN 只會以 doc_id 欄位作為結合依據。使用 Q07 確認唯一同名欄位後，兩種寫法（NATURAL JOIN 與 FROM 兩表加 WHERE 等值條件）核對的筆數皆為 634 筆，完全相同。
+指向時間點：02:13
+
+【測試問題 2】
+問題：Self Join 如何排除自己與自己配對？
+AI 助教回答：
+在使用 Self Join 時，只要在 WHERE 條件裡加入 A.doc_id 小於 B.doc_id 的限制，就能同時避免同一筆資料與自己配對，並排除正向與反向的重複配對。
+指向時間點：02:13
